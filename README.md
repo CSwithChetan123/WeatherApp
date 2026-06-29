@@ -1,16 +1,55 @@
-# React + Vite
+Markdown
+# 🌤️ WeatherApp
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive and real-time weather application built with React, Vite, and Material UI. This app connects to the OpenWeatherMap API to retrieve accurate, live weather statistics for any searched city worldwide.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+Check out the live deployment here: **https://weatherapp-mduy.onrender.com**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
+* **Real-time Search:** Instantly fetch up-to-date weather details for any city.
+* **Comprehensive Stats:** Displays current temperature, maximum/minimum temperature, humidity, "feels like" metrics, and weather conditions.
+* **Modern UI:** Styled using Material UI (MUI) components including text fields, buttons, and responsive material cards.
+* **Secure Architecture:** Built with client-side environment variable protections to prevent API key exposure on public version control platforms.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
+* **Frontend Library:** React.js
+* **Build Tool / Bundler:** Vite
+* **UI Components:** Material UI (MUI)
+* **API Integration:** OpenWeatherMap API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ⚙️ Installation & Setup
+
+If you would like to run this project locally, follow these steps:
+
+### 1. Clone the Repository
+```bash
+git clone [https://github.com/CSwithChetan123/WeatherApp.git](https://github.com/CSwithChetan123/WeatherApp.git)
+cd WeatherApp
+
+---
+## 2. Install Dependencies
+```bash
+npm install
+```
+
+## 3. Set up Environment Variables
+Create a `.env` file in the root directory of your project (same folder as `package.json`) and add your OpenWeatherMap API Key using Vite's prefix convention:
+
+```plaintext
+VITE_WEATHER_API_KEY=your_actual_api_key_here
+```
+
+## 4. Run the Development Server
+```bash
+npm run dev
+```
+Open your browser and navigate to [http://localhost:5173](http://localhost:5173) to view the app.
+
+
